@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Software engineering roles in the US and remote, from employers' own career pages. **18,886 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Software engineering roles in the US and remote, from employers' own career pages. **18,854 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 18,886, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
+👉 **See all 18,854, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,8 @@ Software engineering roles in the US and remote, from employers' own career page
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Augmodo](https://jobs.ashbyhq.com/augmodo)** | **[Computer Vision Engineer – Features &amp; Products](https://interviewchamp.ai/jobs/augmodo-computer-vision-engineer-features-products-879425ea-4e62-43f5-a33a-26daf4645df8?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | United States (Remote) | Remote | From $155k | Nov 29 |
+| **[Augmodo](https://jobs.ashbyhq.com/augmodo)** | **[CV Engineer – Edge &amp; Pipeline](https://interviewchamp.ai/jobs/augmodo-cv-engineer-edge-pipeline-1449233a-f9e9-4648-81cd-cafcdef221a8?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | United States (Remote) | Remote | From $160k | Nov 29 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Power Electronics Engineer](https://interviewchamp.ai/jobs/clera-senior-power-electronics-engineer-89ff0f16-68aa-4e70-9ef2-827f23e12c62?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco | On-site | $135k–$190k | Nov 29 |
 | **[Aleph](https://jobs.ashbyhq.com/aleph)** | **[RevOps Engineer](https://interviewchamp.ai/jobs/aleph-revops-engineer-d6551957-1628-4a09-8910-8c1fe571c8e2?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Americas (Remote) | Remote | $71k–$195k | Nov 29 |
 | **[Aurelius Systems](https://jobs.ashbyhq.com/aureliussystems)** | **[Electrical Engineer](https://interviewchamp.ai/jobs/aureliussystems-electrical-engineer-8c8f823b-e603-4b01-8a95-30166bb21560?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco | On-site | $130k–$170k | Nov 29 |
@@ -180,9 +182,7 @@ Software engineering roles in the US and remote, from employers' own career page
 | **[Watney](https://jobs.ashbyhq.com/watney)** | **[Staff Mechanical Engineer - Robotics](https://interviewchamp.ai/jobs/watney-staff-mechanical-engineer-robotics-b636a61d-5725-4f4b-8336-1f489d7382c6?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco | On-site |  | Nov 25 |
 | **[xAI](https://job-boards.greenhouse.io/xai)** | **[Lead Software Engineer, X Chat](https://interviewchamp.ai/jobs/xai-lead-software-engineer-x-chat-5308947007?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Palo Alto, CA | On-site | $180k–$390k | Nov 25 |
 | **[xAI](https://job-boards.greenhouse.io/xai)** | **[Principal Software Engineer, X Chat](https://interviewchamp.ai/jobs/xai-principal-software-engineer-x-chat-5308958007?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Palo Alto, CA | On-site | $240k–$350k | Nov 25 |
-| **[E2b](https://jobs.ashbyhq.com/e2b)** | **[Business Analytics Engineer](https://interviewchamp.ai/jobs/e2b-business-analytics-engineer-825c8398-7d2f-4614-85c9-1fdc6e86b06b?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco | On-site | $200k–$250k | Nov 25 |
-| **[Elevations Credit Union](https://job-boards.greenhouse.io/elevationscreditunion)** | **[Core Engineer](https://interviewchamp.ai/jobs/elevationscreditunion-core-engineer-4757918005?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Broomfield, Colorado, United States | On-site | $89.7k–$112.2k | Nov 25 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-11-29 07:45 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-11-29 18:01 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.

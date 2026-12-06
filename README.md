@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Software engineering roles in the US and remote, from employers' own career pages. **19,447 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Software engineering roles in the US and remote, from employers' own career pages. **19,450 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 19,447, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
+👉 **See all 19,450, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,10 +32,13 @@ Software engineering roles in the US and remote, from employers' own career page
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Systems Integration Engineer](https://interviewchamp.ai/jobs/clera-senior-systems-integration-engineer-bd1aaff2-11c0-4ce2-8920-7d4e98ab43e2?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | California | On-site |  | Dec 5 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founding Engineer, Inference](https://interviewchamp.ai/jobs/clera-founding-engineer-inference-a112d2b7-5862-4447-9c1a-77ceb8930b93?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | remote | Remote | $200k–$350k | Dec 5 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Senior Backend/Full Stack Engineer](https://interviewchamp.ai/jobs/clera-senior-backend-full-stack-engineer-256e250e-da46-4f47-b0ff-73a2a3422b48?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco | On-site | $100k–$200k | Dec 5 |
+| **[Anduril Industries](https://anduril.com)** | **[Senior Manufacturing Engineer](https://interviewchamp.ai/jobs/andurilindustries-senior-manufacturing-engineer-5318031007?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Hudson, New Hampshire, United States | On-site | $140k–$185k | Dec 5 |
 | **[Regent](https://jobs.ashbyhq.com/REGENT)** | **[Staff ML Platform Engineer](https://interviewchamp.ai/jobs/regent-staff-ml-platform-engineer-63ccc46a-4b4a-4543-88ac-1e2a75c7ba5a?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | North Kingstown, Rhode Island, USA | On-site |  | Dec 5 |
 | **[Anduril Industries](https://anduril.com)** | **[Senior Manufacturing Engineer, Electronic Warfare](https://interviewchamp.ai/jobs/andurilindustries-senior-manufacturing-engineer-electronic-warfare-5318023007?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Irvine, California, United States | On-site | $146k–$194k | Dec 5 |
 | **[Anduril Industries](https://anduril.com)** | **[Senior Manufacturing Engineer, Electro-Mechanical](https://interviewchamp.ai/jobs/andurilindustries-senior-manufacturing-engineer-electro-mechanical-5318022007?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Irvine, California, United States | On-site | $146k–$194k | Dec 5 |
-| **[Anduril Industries](https://anduril.com)** | **[Manufacturing Engineer, Electromagnetic Warfare](https://interviewchamp.ai/jobs/andurilindustries-manufacturing-engineer-electromagnetic-warfare-5318021007?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Irvine, California, United States | On-site | $129k–$171k | Dec 5 |
 | **[Regent](https://jobs.ashbyhq.com/REGENT)** | **[Flight Control Test Engineer](https://interviewchamp.ai/jobs/regent-flight-control-test-engineer-34a988f5-022b-4d24-8417-64d32e781676?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | North Kingstown, Rhode Island, USA | On-site |  | Dec 5 |
 | **[Regent](https://jobs.ashbyhq.com/REGENT)** | **[Staff Electrical Engineer, ESS](https://interviewchamp.ai/jobs/regent-staff-electrical-engineer-ess-7516d061-1928-4c41-94e4-9d2684df98b6?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | North Kingstown, Rhode Island, USA | On-site |  | Dec 5 |
 | **[SpaceX](https://spacex.com)** | **[Automation &amp; Controls Engineer, Starship Launch Pad](https://interviewchamp.ai/jobs/spacex-automation-controls-engineer-starship-launch-pad-8958788002?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Cape Canaveral, FL | On-site |  | Dec 5 |
@@ -179,10 +182,7 @@ Software engineering roles in the US and remote, from employers' own career page
 | **[Rescale](https://jobs.ashbyhq.com/rescale)** | **[Intern - Software Engineer, AI](https://interviewchamp.ai/jobs/rescale-intern-software-engineer-ai-bd05ed91-5452-4e83-8698-f1445aa50912?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Remote (United States) | Remote |  | Dec 4 |
 | **[Kelso Industries](https://careers.kelso-industries.com)** | **[Programmer/Automation Technician](https://interviewchamp.ai/jobs/kelsoindustries-programmer-automation-technician-5502935008?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Williston, ND | On-site |  | Dec 4 |
 | **[ExtraHop](https://extrahop.com)** | **[Senior Sales Engineer, Financial Services](https://interviewchamp.ai/jobs/extrahopnetworks-senior-sales-engineer-financial-services-6280110004?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Remote (US) | Remote | $150k–$165k | Dec 4 |
-| **[MaintainX](https://jobs.ashbyhq.com/maintainx)** | **[Principal AI Engineer](https://interviewchamp.ai/jobs/maintainx-principal-ai-engineer-289ce763-d023-4829-acbe-9b07d5fcc4f2?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco (Remote) | Remote | $152k–$272k | Dec 4 |
-| **[Accela](https://job-boards.greenhouse.io/accela)** | **[Sr. Sales Engineer](https://interviewchamp.ai/jobs/accela-sr-sales-engineer-8444550?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Remote Based - US | Remote |  | Dec 4 |
-| **[Zipline](https://www.zipline.com)** | **[Lead Powertrain Engineer, New Products](https://interviewchamp.ai/jobs/flyzipline-lead-powertrain-engineer-new-products-8222835003?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | South San Francisco, California, USA | On-site |  | Dec 4 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-05 18:14 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-06 00:20 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.

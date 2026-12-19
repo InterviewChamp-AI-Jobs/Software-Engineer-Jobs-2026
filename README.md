@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Software engineering roles in the US and remote, from employers' own career pages. **20,055 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Software engineering roles in the US and remote, from employers' own career pages. **20,051 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 20,055, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
+👉 **See all 20,051, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,9 @@ Software engineering roles in the US and remote, from employers' own career page
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Neural Earth](https://jobs.ashbyhq.com/neural-earth)** | **[AI/ML Engineer II](https://interviewchamp.ai/jobs/neural-earth-ai-ml-engineer-ii-61cdc853-2b8f-4d15-83fe-6f6cdc3c9256?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | United States (Remote) | Remote | $145k–$160k | Dec 19 |
+| **[Fresnosummit](https://jobs.ashbyhq.com/fresnosummit)** | **[Senior AI Engineer](https://interviewchamp.ai/jobs/fresnosummit-senior-ai-engineer-19a07e5f-e50e-4f4d-a22d-596be105cb70?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Remote | Remote | $180k–$250k | Dec 19 |
+| **[Build Technologies](https://jobs.ashbyhq.com/build)** | **[Senior Design Engineer, AEC (Data Centers)](https://interviewchamp.ai/jobs/build-senior-design-engineer-aec-data-centers-0a5f7753-79a1-4354-a88e-81223c775b94?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Remote | Remote | $150k–$225k | Dec 19 |
 | **[Getduranta](https://jobs.lever.co/getduranta)** | **[AI Data Engineer](https://interviewchamp.ai/jobs/getduranta-ai-data-engineer-6f915682-7dc1-40b7-ac16-6a43ddc60a11?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Seattle, WA | On-site | $140k–$200k | Dec 19 |
 | **[Ellipsis Health](https://jobs.ashbyhq.com/ellipsis-health)** | **[Backend Engineer, Forward Deployed (Mid-level +)](https://interviewchamp.ai/jobs/ellipsis-health-backend-engineer-forward-deployed-mid-level-ca253e74-ffa4-4aef-a969-6e57de577cc4?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco - Hybrid (Remote) | Remote | $160k–$210k | Dec 19 |
 | **[Natera](https://job-boards.greenhouse.io/natera)** | **[Lead Quality Engineer](https://interviewchamp.ai/jobs/natera-lead-quality-engineer-6301953004?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Austin, TX | On-site | $110k–$160k | Dec 19 |
@@ -179,10 +182,7 @@ Software engineering roles in the US and remote, from employers' own career page
 | **[Artemis](https://jobs.ashbyhq.com/artemis)** | **[Senior Software Engineer](https://interviewchamp.ai/jobs/artemis-senior-software-engineer-fde70b17-ca62-44ad-8efc-25ca05b2da8e?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | New York City | On-site |  | Dec 18 |
 | **[Relativity Space](https://relativityspace.com)** | **[Senior Fluids Design Engineer, Payload Engineering](https://interviewchamp.ai/jobs/relativity-senior-fluids-design-engineer-payload-engineering-8991741002?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Colorado, USA | On-site | $132k–$198k | Dec 18 |
 | **[CP Group](https://cpgcre.com)** | **[Assistant Chief Engineer](https://interviewchamp.ai/jobs/cpgroup-assistant-chief-engineer-5515646008?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Miami | On-site |  | Dec 18 |
-| **[Ellipsis Health](https://jobs.ashbyhq.com/ellipsis-health)** | **[Senior DevSecOps Engineer](https://interviewchamp.ai/jobs/ellipsis-health-senior-devsecops-engineer-78e32d78-1d61-4d88-afee-9ac93d1bfbf6?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco - Hybrid (Remote) | Remote | $160k–$250k | Dec 18 |
-| **[Ambiq Micro, Inc.](https://job-boards.greenhouse.io/ambiqmicroinc)** | **[MCU Software Security Summer Intern](https://interviewchamp.ai/jobs/ambiqmicroinc-mcu-software-security-summer-intern-4469944009?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Austin, Texas, United States | On-site |  | Dec 18 |
-| **[CP Group](https://cpgcre.com)** | **[Building Engineer](https://interviewchamp.ai/jobs/cpgroup-building-engineer-5515610008?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Miami | On-site |  | Dec 18 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-19 09:28 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-19 17:13 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.

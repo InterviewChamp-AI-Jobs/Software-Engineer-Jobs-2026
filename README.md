@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Software engineering roles in the US and remote, from employers' own career pages. **19,960 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Software engineering roles in the US and remote, from employers' own career pages. **20,032 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 19,960, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
+👉 **See all 20,032, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,7 @@ Software engineering roles in the US and remote, from employers' own career page
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[1X](https://jobs.ashbyhq.com/1x)** | **[Senior Sensor Engineer — Productization](https://interviewchamp.ai/jobs/1x-senior-sensor-engineer-productization-cb95cb1a-ad9a-4446-bb32-c35d7acc1896?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Carlos, CA | On-site | $189k–$247k | Dec 20 |
 | **[1X](https://jobs.ashbyhq.com/1x)** | **[Software Engineer — Data Infrastructure &amp; Tooling](https://interviewchamp.ai/jobs/1x-software-engineer-data-infrastructure-tooling-dde9aabc-bfed-4e12-b339-376458dca50e?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Carlos, CA | On-site | $200k–$275k | Dec 20 |
 | **[Flatiron Health](https://flatiron.com)** | **[Senior Red Team Security Engineer](https://interviewchamp.ai/jobs/flatironhealth-senior-red-team-security-engineer-8504750?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Seattle, Washington | On-site | $144k–$199k | Dec 20 |
 | **[Flatiron Health](https://flatiron.com)** | **[Senior Red Team Security Engineer](https://interviewchamp.ai/jobs/flatironhealth-senior-red-team-security-engineer-8504749?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco, California | On-site | $152k–$209k | Dec 20 |
@@ -69,7 +70,6 @@ Software engineering roles in the US and remote, from employers' own career page
 | **[CHAOS Industries](https://job-boards.greenhouse.io/chaosindustries)** | **[Senior Software Quality Engineer](https://interviewchamp.ai/jobs/chaosindustries-senior-software-quality-engineer-5330611007?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | El Segundo, California, United States | On-site | $140k–$210k | Dec 19 |
 | **[1X](https://jobs.ashbyhq.com/1x)** | **[Senior Mechanical Research Engineer](https://interviewchamp.ai/jobs/1x-senior-mechanical-research-engineer-84fd59f8-1de0-479f-a65c-58ddd5ee21da?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Carlos, CA | On-site | $189k–$247k | Dec 19 |
 | **[T-Rex Solutions](https://www.trexsolutionsllc.com)** | **[API Gateway Engineer](https://interviewchamp.ai/jobs/trexsolutions-api-gateway-engineer-8994283002?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | 100% Remote | Remote | $100k–$135k | Dec 19 |
-| **[1X](https://jobs.ashbyhq.com/1x)** | **[Mechanical Research Engineer](https://interviewchamp.ai/jobs/1x-mechanical-research-engineer-d809e53f-1687-4fa3-9b43-f5afddd64ff3?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Carlos, CA | On-site | $154k–$201k | Dec 19 |
 | **[T-Rex Solutions](https://www.trexsolutionsllc.com)** | **[Database Engineer](https://interviewchamp.ai/jobs/trexsolutions-database-engineer-8994280002?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | 100% Remote | Remote | $100k–$135k | Dec 19 |
 | **[T-Rex Solutions](https://www.trexsolutionsllc.com)** | **[Java Developer](https://interviewchamp.ai/jobs/trexsolutions-java-developer-8994279002?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | 100% Remote | Remote | $100k–$151k | Dec 19 |
 | **[VectorUSA](https://www.vectorusa.com)** | **[Senior AWS Infrastructure Engineer](https://interviewchamp.ai/jobs/vectorusa-senior-aws-infrastructure-engineer-8239340003?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Torrance, California | On-site | From $125k | Dec 19 |
@@ -185,4 +185,4 @@ Software engineering roles in the US and remote, from employers' own career page
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-20 05:25 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-20 12:42 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.

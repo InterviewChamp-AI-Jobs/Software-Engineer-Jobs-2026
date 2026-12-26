@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Software engineering roles in the US and remote, from employers' own career pages. **19,664 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Software engineering roles in the US and remote, from employers' own career pages. **19,675 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 19,664, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
+👉 **See all 19,675, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,8 @@ Software engineering roles in the US and remote, from employers' own career page
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Currentsurgical](https://jobs.ashbyhq.com/currentsurgical)** | **[Senior Electrical Engineer](https://interviewchamp.ai/jobs/currentsurgical-senior-electrical-engineer-82f6d89c-13f4-49d6-ae81-b23e1d41e8b4?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco | On-site |  | Dec 25 |
+| **[Astera Labs Early Career - North America 2027](https://job-boards.greenhouse.io/asteraearlycareer2027)** | **[Product Applications Engineer Intern (Custom Silicon)](https://interviewchamp.ai/jobs/asteraearlycareer2027-product-applications-engineer-intern-custom-silicon-4766655005?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Jose, CA | On-site |  | Dec 25 |
 | **[Knot](https://jobs.ashbyhq.com/knot)** | **[Lead Solutions Engineer](https://interviewchamp.ai/jobs/knot-lead-solutions-engineer-cdac36e3-9429-4a3a-a03f-1ec91559a002?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | New York, NY | On-site | $150k–$200k | Dec 25 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founding Engineer](https://interviewchamp.ai/jobs/clera-founding-engineer-abfc7dc7-40fe-46a5-956b-58a9be7ed1ad?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | New York (Remote) | Remote | $156k–$182k | Dec 25 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Clinical Data Engineer](https://interviewchamp.ai/jobs/clera-clinical-data-engineer-261db5d2-7a4b-4195-b2f5-6aca9bb24a12?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco | On-site |  | Dec 25 |
@@ -180,9 +182,7 @@ Software engineering roles in the US and remote, from employers' own career page
 | **[Anduril Industries](https://anduril.com)** | **[Forward Deployed Engineer](https://interviewchamp.ai/jobs/andurilindustries-forward-deployed-engineer-5336183007?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Waltham, Massachusetts, United States | On-site | $191k–$254k | Dec 23 |
 | **[Tessera Therapeutics](https://job-boards.greenhouse.io/tesseratherapeutics)** | **[Senior Engineer I, Manufacturing Sciences and Technology](https://interviewchamp.ai/jobs/tesseratherapeutics-senior-engineer-i-manufacturing-sciences-and-technology-5336175007?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Somerville, Massachusetts, United States | On-site | $105k–$127k | Dec 23 |
 | **[Clinical Architecture](https://job-boards.greenhouse.io/clinicalarchitecture)** | **[Software Test Lead](https://interviewchamp.ai/jobs/clinicalarchitecture-software-test-lead-5336171007?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Indianapolis, Indiana, United States | On-site |  | Dec 23 |
-| **[Ripple](https://ripple.com)** | **[Staff Security Engineer, Incident Response](https://interviewchamp.ai/jobs/ripple-staff-security-engineer-incident-response-8512148?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco, CA, United States | On-site | $220k–$285k | Dec 23 |
-| **[Iambic Therapeutics](https://jobs.ashbyhq.com/iambic-therapeutics)** | **[Machine Learning Scientist II / Sr. Machine Learning Scientist - Clinical Prediction](https://interviewchamp.ai/jobs/iambic-therapeutics-machine-learning-scientist-ii-sr-machine-learning-scientist-clinical-prediction-1ad9d5be-6283-4dd3-bc56-2503622a44a3?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Remote - US | Remote | $168k–$235k | Dec 23 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-25 18:53 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-26 01:25 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.

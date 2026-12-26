@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Software engineering roles in the US and remote, from employers' own career pages. **19,675 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Software engineering roles in the US and remote, from employers' own career pages. **19,671 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 19,675, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
+👉 **See all 19,671, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,8 @@ Software engineering roles in the US and remote, from employers' own career page
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Phamily](https://job-boards.greenhouse.io/jobsatphamily)** | **[Senior Software Engineer (Value Based Care)](https://interviewchamp.ai/jobs/jobsatphamily-senior-software-engineer-value-based-care-5520295008?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Chicago, IL | On-site | $140k–$175k | Dec 26 |
+| **[Signal and Strand](https://job-boards.greenhouse.io/signalandstrand)** | **[AV Design Engineer, Immersive Cinema &amp; Projection Systems](https://interviewchamp.ai/jobs/signalandstrand-av-design-engineer-immersive-cinema-projection-systems-4568891009?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Burbank, California, United States | On-site | $70k–$90k | Dec 26 |
 | **[Currentsurgical](https://jobs.ashbyhq.com/currentsurgical)** | **[Senior Electrical Engineer](https://interviewchamp.ai/jobs/currentsurgical-senior-electrical-engineer-82f6d89c-13f4-49d6-ae81-b23e1d41e8b4?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco | On-site |  | Dec 25 |
 | **[Astera Labs Early Career - North America 2027](https://job-boards.greenhouse.io/asteraearlycareer2027)** | **[Product Applications Engineer Intern (Custom Silicon)](https://interviewchamp.ai/jobs/asteraearlycareer2027-product-applications-engineer-intern-custom-silicon-4766655005?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Jose, CA | On-site |  | Dec 25 |
 | **[Knot](https://jobs.ashbyhq.com/knot)** | **[Lead Solutions Engineer](https://interviewchamp.ai/jobs/knot-lead-solutions-engineer-cdac36e3-9429-4a3a-a03f-1ec91559a002?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | New York, NY | On-site | $150k–$200k | Dec 25 |
@@ -180,9 +182,7 @@ Software engineering roles in the US and remote, from employers' own career page
 | **[Doctronic](https://jobs.ashbyhq.com/doctronic)** | **[Research Engineer, Post-Training](https://interviewchamp.ai/jobs/doctronic-research-engineer-post-training-e7263a6f-5529-4d02-8f3b-157ec1e57592?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | New York City (Remote) | Remote | $200k–$300k | Dec 23 |
 | **[Robinhood](https://robinhood.com)** | **[Senior Software Engineer, Agentic Apps](https://interviewchamp.ai/jobs/robinhood-senior-software-engineer-agentic-apps-8507819?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Menlo Park, CA; New York, NY | On-site | $196k–$230k | Dec 23 |
 | **[Anduril Industries](https://anduril.com)** | **[Forward Deployed Engineer](https://interviewchamp.ai/jobs/andurilindustries-forward-deployed-engineer-5336183007?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Waltham, Massachusetts, United States | On-site | $191k–$254k | Dec 23 |
-| **[Tessera Therapeutics](https://job-boards.greenhouse.io/tesseratherapeutics)** | **[Senior Engineer I, Manufacturing Sciences and Technology](https://interviewchamp.ai/jobs/tesseratherapeutics-senior-engineer-i-manufacturing-sciences-and-technology-5336175007?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Somerville, Massachusetts, United States | On-site | $105k–$127k | Dec 23 |
-| **[Clinical Architecture](https://job-boards.greenhouse.io/clinicalarchitecture)** | **[Software Test Lead](https://interviewchamp.ai/jobs/clinicalarchitecture-software-test-lead-5336171007?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Indianapolis, Indiana, United States | On-site |  | Dec 23 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-26 01:25 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-26 10:24 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.

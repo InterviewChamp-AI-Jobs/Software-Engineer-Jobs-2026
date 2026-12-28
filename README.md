@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Software engineering roles in the US and remote, from employers' own career pages. **19,566 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Software engineering roles in the US and remote, from employers' own career pages. **19,500 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 19,566, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
+👉 **See all 19,500, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,6 +35,8 @@ Software engineering roles in the US and remote, from employers' own career page
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Prolific Machines](https://jobs.lever.co/prolific-machines)** | **[Senior Bioprocess Engineer](https://interviewchamp.ai/jobs/prolific-machines-senior-bioprocess-engineer-928782ca-fe5d-4c92-b0da-6c9bd2a0a240?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Emeryville, California | On-site | $135k–$175k | Dec 27 |
+| **[The New York Times](https://nytimes.com)** | **[iOS Engineer](https://interviewchamp.ai/jobs/thenewyorktimes-ios-engineer-4766965005?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | New York, NY | On-site | $110k–$130k | Dec 27 |
 | **[Anavation](https://jobs.lever.co/anavationllc)** | **[Infrastructure &amp; Cloud Engineer](https://interviewchamp.ai/jobs/anavationllc-infrastructure-cloud-engineer-090daf2f-f529-4494-a012-1c159e46a73c?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Chantilly, VA | On-site | $85k–$200k | Dec 27 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Founding Engineer](https://interviewchamp.ai/jobs/clera-founding-engineer-7ffd0527-7de3-40f0-93b1-e27376075943?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco | On-site | $150k–$250k | Dec 27 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Mid-Level Machine Learning Engineer](https://interviewchamp.ai/jobs/clera-mid-level-machine-learning-engineer-0bed018e-8011-44fe-a755-247df9988f2c?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco | On-site | $140k | Dec 27 |
@@ -183,9 +185,7 @@ Software engineering roles in the US and remote, from employers' own career page
 | **[Fin](https://job-boards.greenhouse.io/intercom)** | **[Senior Solutions Engineer](https://interviewchamp.ai/jobs/intercom-senior-solutions-engineer-8512278?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | New York, New York | On-site | $231.3k–$276.3k | Dec 23 |
 | **[Cesium Astro](https://jobs.lever.co/CesiumAstro)** | **[Senior Mechanical Engineer](https://interviewchamp.ai/jobs/cesiumastro-senior-mechanical-engineer-67f0502d-5090-4c0f-aee4-ef5981002c38?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Huntsville, AL | On-site |  | Dec 23 |
 | **[Loenbro](https://job-boards.greenhouse.io/loenbro)** | **[Project Engineer - Structural](https://interviewchamp.ai/jobs/loenbro-project-engineer-structural-4567733009?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Gilbert, AZ | On-site |  | Dec 23 |
-| **[Braze](https://braze.com)** | **[Senior Software Engineer II, iOS](https://interviewchamp.ai/jobs/braze-senior-software-engineer-ii-ios-8499045?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | San Francisco | On-site | From $156.4k | Dec 23 |
-| **[Braze](https://braze.com)** | **[Senior Software Engineer II, iOS](https://interviewchamp.ai/jobs/braze-senior-software-engineer-ii-ios-8499030?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Chicago | On-site | From $156.4k | Dec 23 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-27 19:54 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-28 01:25 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.

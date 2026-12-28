@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Software engineering roles in the US and remote, from employers' own career pages. **19,500 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Software engineering roles in the US and remote, from employers' own career pages. **19,463 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 19,500, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
+👉 **See all 19,463, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,6 +35,10 @@ Software engineering roles in the US and remote, from employers' own career page
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Agricultural Research Service](https://www.usajobs.gov)** | **[Research Agronomist/Agricultural Engineer](https://interviewchamp.ai/jobs/agricultural-research-service-usajobs-research-agronomist-agricultural-engineer-897932100?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Florence, South Carolina | On-site | $89,508–$163,514 | Dec 28 |
+| **[Army Tank-Automotive and Armament Command (TACOM)](https://www.usajobs.gov)** | **[MECHANICAL ENGINEER](https://interviewchamp.ai/jobs/army-tank-automotive-and-armament-command-tacom-usajobs-mechanical-engineer-897287200?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Anniston Army Depot, Alabama | On-site | $45,239–$117,535 | Dec 28 |
+| **[United States Army Installation Management Command](https://www.usajobs.gov)** | **[Supervisory General Engineer](https://interviewchamp.ai/jobs/united-states-army-installation-management-command-usajobs-supervisory-general-engineer-897798200?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Monterey, California | On-site | $133,060–$172,980 | Dec 28 |
+| **[Veterans Health Administration](https://www.usajobs.gov)** | **[Supervisory Healthcare Engineer](https://interviewchamp.ai/jobs/veterans-health-administration-usajobs-supervisory-healthcare-engineer-897723500?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Wichita, Kansas | On-site | $116,384–$151,301 | Dec 28 |
 | **[Prolific Machines](https://jobs.lever.co/prolific-machines)** | **[Senior Bioprocess Engineer](https://interviewchamp.ai/jobs/prolific-machines-senior-bioprocess-engineer-928782ca-fe5d-4c92-b0da-6c9bd2a0a240?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Emeryville, California | On-site | $135k–$175k | Dec 27 |
 | **[The New York Times](https://nytimes.com)** | **[iOS Engineer](https://interviewchamp.ai/jobs/thenewyorktimes-ios-engineer-4766965005?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | New York, NY | On-site | $110k–$130k | Dec 27 |
 | **[Anavation](https://jobs.lever.co/anavationllc)** | **[Infrastructure &amp; Cloud Engineer](https://interviewchamp.ai/jobs/anavationllc-infrastructure-cloud-engineer-090daf2f-f529-4494-a012-1c159e46a73c?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Chantilly, VA | On-site | $85k–$200k | Dec 27 |
@@ -181,11 +185,7 @@ Software engineering roles in the US and remote, from employers' own career page
 | **[Mariana Minerals](https://jobs.ashbyhq.com/marianaminerals)** | **[Sr. Mechanical Engineer](https://interviewchamp.ai/jobs/marianaminerals-sr-mechanical-engineer-e23a37c5-96a7-40d8-b830-1edffd437894?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Remote | Remote | $110k–$150k | Dec 23 |
 | **[Horizon3ai](https://jobs.ashbyhq.com/horizon3ai)** | **[Sales Engineer (Great Lakes Region)](https://interviewchamp.ai/jobs/horizon3ai-sales-engineer-great-lakes-region-9b124736-4aee-44ff-ae02-d8e4b1364737?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | US, Remote | Remote |  | Dec 23 |
 | **[Osmo](https://jobs.ashbyhq.com/osmo)** | **[Principal Software, TPM](https://interviewchamp.ai/jobs/osmo-principal-software-tpm-3d19dbb0-fefd-40e1-ac60-2c0158d1b753?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Elizabeth, NJ | On-site | $240k–$275k | Dec 23 |
-| **[Osmo](https://jobs.ashbyhq.com/osmo)** | **[Principal Software Technical Product Manager](https://interviewchamp.ai/jobs/osmo-principal-software-technical-product-manager-0dbe47b6-639b-44f3-946d-1f8b66ea827f?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Elizabeth, NJ | On-site | $201k–$231k | Dec 23 |
-| **[Fin](https://job-boards.greenhouse.io/intercom)** | **[Senior Solutions Engineer](https://interviewchamp.ai/jobs/intercom-senior-solutions-engineer-8512278?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | New York, New York | On-site | $231.3k–$276.3k | Dec 23 |
-| **[Cesium Astro](https://jobs.lever.co/CesiumAstro)** | **[Senior Mechanical Engineer](https://interviewchamp.ai/jobs/cesiumastro-senior-mechanical-engineer-67f0502d-5090-4c0f-aee4-ef5981002c38?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Huntsville, AL | On-site |  | Dec 23 |
-| **[Loenbro](https://job-boards.greenhouse.io/loenbro)** | **[Project Engineer - Structural](https://interviewchamp.ai/jobs/loenbro-project-engineer-structural-4567733009?utm_source=github&utm_medium=referral&utm_campaign=software_engineer_jobs)** | Gilbert, AZ | On-site |  | Dec 23 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [New Grad and Entry-Level Jobs](https://github.com/InterviewChamp-AI-Jobs/New-Grad-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-28 01:25 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-28 11:59 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
